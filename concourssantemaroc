@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Developer Website - My Android App</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 40px;
+            background: #f5f5f5;
+            color: #333;
+        }
+        .container {
+            max-width: 800px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        p {
+            line-height: 1.6;
+        }
+        .footer {
+            margin-top: 40px;
+            text-align: center;
+            font-size: 14px;
+            color: #777;
+        }
+        a {
+            color: #007bff;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Welcome</h1>
+        <p>This is the official developer website for our Android applications.</p>
+
+        <h2>Contact</h2>
+        <p>Email: <a href="mailto:votre-email@gmail.com">votre-email@gmail.com</a></p>
+
+        <h2>Privacy Policy</h2>
+        <p>You can include your privacy policy here or add a link to another page.</p>
+    </div>
+
+    <div class="footer">
+        © 2025 - Android Developer
+    </div>
+</body>
+</html>
+facebook.com, 828766069713906, DIRECT, c3e20eee3f780d68
